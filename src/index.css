@@ -1,0 +1,10 @@
+@import "tailwindcss";
+body {
+height: 100vh;
+
+}
+
+@theme{
+
+  --color-bg-100:#e2e8f0;
+}
