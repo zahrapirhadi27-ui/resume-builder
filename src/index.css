@@ -7,4 +7,8 @@ height: 100vh;
 @theme{
 
   --color-bg-100:#e2e8f0;
+  --color-bg-200:#EDF2F7;
+  --color-bg-300:#38b2ac;
+  --color-text-white:#FFFFFF;
+  --color-text-green:#38B2AC;
 }
